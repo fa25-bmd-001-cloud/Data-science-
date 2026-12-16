@@ -1,0 +1,5 @@
+Variable,Measurement_Scale,Explanation
+Household_ID,Nominal (identifier),Identifies each household
+Monthly_Income,Ratio,Income has a meaningful zero
+Family_Size,Ratio,Number of family members
+Residential_Area,Nominal,Urban or Rural category
