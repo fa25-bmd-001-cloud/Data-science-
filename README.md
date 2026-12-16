@@ -1,6 +1,6 @@
 # DSC293 Assignment - Applied Financial Data Analysis Using Python
 
-- **Name:** <ChamanFatima >
+- **Name:** <Chaman>
 - **Registration No:** <FA25-BMD-001>
 - **Course:** DSC293 - Data Science Fundamentals
 - **University:** COMSATS University Islamabad, Sahiwal Campus
