@@ -1,6 +1,6 @@
 # DSC293 Assignment - Applied Financial Data Analysis Using Python
 
-- **Name:**Chaman
+- **Name:** Chaman
 - **Registration No:** FA25-BMD-001
 - **Course:** DSC293 - Data Science Fundamentals
 - **University:** COMSATS University Islamabad, Sahiwal Campus
@@ -45,8 +45,8 @@ Before/after record counts are given in each final report.
    (`openpyxl` and `python-docx` are only needed if the code writes the Excel and Word outputs.)
 3. Clone the repository and open the folder:
    ```bash
-   git clone https://github.com/<username>/DSC293-Assignment-<RegNo>.git
-   cd DSC293-Assignment-<RegNo>
+   git clone https://github.com/fa25-bmd-001-cloud/DSC293-Assignment-FA25-BMD-001.git
+   cd DSC293-Assignment-FA25-BMD-001
    ```
 4. Run a scenario from the repository root so the relative paths to `Datasets/` work:
    ```bash
